@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    font-family: var(--font-poppins), system-ui, sans-serif;
+  }
+}
+@theme {
+  --color-primary: #ffffff;
+  --color-secondary: #1470af;
+  --color-secondary-hover: #0f5a8a;
+  --color-secondary-active: #0c4a72;
+}
